@@ -1,0 +1,12 @@
+/* Article-only layout; shared site typography and image behavior stay in use. */
+.football-figure { box-sizing: border-box; width: 100%; min-width: 0; max-width: 100%; margin: 1.8rem 0; }
+.football-figure img { display: block; width: 100%; max-width: 680px; height: auto; margin: 0 auto; border: 1px solid #94a3b844; border-radius: .7rem; transform: none !important; transition: none !important; animation: none !important; }
+.football-figure figcaption { margin: .7rem auto 0; max-width: 680px; font-size: .92rem; line-height: 1.65; overflow-wrap: anywhere; }
+.football-table { min-width: 0; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; margin-block: 1rem; }
+.football-table table { width: 100%; margin-block: .5rem; }
+.football-table th { white-space: nowrap; }
+.football-table td { min-width: 5rem; }
+@media (max-width: 600px) {
+  .football-figure { margin-block: 1.3rem; }
+  .football-figure figcaption { font-size: .9rem; }
+}
